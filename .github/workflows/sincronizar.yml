@@ -1,0 +1,31 @@
+# Cada mañana llena el repo con los agentes de gabrielneuman.com/agentes/
+# (scripts/sincronizar.mjs) y sube el cambio si hubo. Corre después del deploy
+# diario del sitio (6:05 CDMX). No necesita secretos: el sitio es público.
+name: Sincronizar con el sitio
+on:
+  schedule:
+    - cron: '40 12 * * *' # 6:40 CDMX
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sincronizar
+  cancel-in-progress: false
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/sincronizar.mjs
+      - name: Subir si cambió algo
+        run: |
+          git add -A skills README.md
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "actualiza: agentes desde gabrielneuman.com"
+          git push

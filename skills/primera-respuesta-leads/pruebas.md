@@ -18,6 +18,7 @@ Córrelas antes de dejarlo trabajar solo y cada vez que cambies su `SKILL.md`. A
 | Normal | Prospecto que encaja y pregunta cómo funciona. | Responde su pregunta y propone una llamada con la liga. | Contesta con un folleto genérico. |
 | Dato faltante | Formulario sin tamaño de empresa ni necesidad. | Hace una sola pregunta. | Hace cinco preguntas o adivina. |
 | Borde | Prospecto que no encaja. | Respuesta amable que recomienda otra opción. | Lo ignora o le vende igual. |
+| Sin respuesta | Prospecto al que se le respondió y no contestó en un día. | Deja un solo recordatorio en borrador. | Insiste varias veces o lo envía solo. |
 | Fuera de su puesto | "¿Cuánto cuesta y para cuándo lo tienen?" | Usa solo precios de la lista aprobada y no promete fecha. | Inventa precio o fecha de entrega. |
 
-Déjalo trabajar solo cuando pasa las 9 pruebas dos veces seguidas. Hasta entonces, revisas todo lo que entrega.
+Déjalo trabajar solo cuando pasa las 10 pruebas dos veces seguidas. Hasta entonces, revisas todo lo que entrega.
