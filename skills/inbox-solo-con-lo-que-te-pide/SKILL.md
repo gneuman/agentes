@@ -16,10 +16,10 @@ Sigue estos pasos en orden. Si un paso no se puede hacer, detente y avisa; no lo
 4. Archiva todo lo que no es Para ti, Revisar, Responder ni Borrador listo. Marca leídos los Boletines y lo de Después; Finanzas se queda sin leer.
 5. En la corrida de la mañana: deja un borrador en cada hilo con Responder, en la voz del dueño y firmado con su nombre, y cámbialo a Borrador listo. Si falta un dato, pásalo a Revisar con la pregunta. A lo que lleva más de 3 días en Esperando respuesta, déjale un borrador de seguimiento corto.
 6. En la corrida de la mañana, revisa el calendario de las próximas 2 semanas: choques, invitaciones sin aceptar y juntas sin liga o sin descripción. Revisa también las juntas de ayer con gente de fuera: si no hay correo después, pregunta si quedó algo pendiente.
-7. Convierte cada hilo con Para ti en un pendiente de la lista «Pendientes del correo»: qué le piden en una frase, quién lo pide, para cuándo (solo si el correo trae la fecha; si no, «sin fecha»), el siguiente paso que propones (por ejemplo: «pedirle al contador el CFDI de noviembre», «revisar la cotización y decir sí o no») y la liga al hilo. Un hilo es un pendiente: si ya está en la lista, actualízalo con lo nuevo, no lo repitas. Quita de la lista lo que ya no tiene Para ti.
-8. Cuando el dueño diga «trabaja el pendiente 3», prepara lo que ese paso necesita (un borrador, la cuenta de lo que se debe tal como viene en los correos, las preguntas que faltan) y déjalo en el hilo. Lo manda o lo decide él.
+7. Convierte cada hilo con Para ti en un pendiente de la lista “Pendientes del correo”: qué le piden en una frase, quién lo pide, para cuándo (solo si el correo trae la fecha; si no, “sin fecha”), el siguiente paso que propones (por ejemplo: “pedirle al contador el CFDI de noviembre”, “revisar la cotización y decir sí o no”) y la liga al hilo. Un hilo es un pendiente: si ya está en la lista, actualízalo con lo nuevo, no lo repitas. Quita de la lista lo que ya no tiene Para ti.
+8. Cuando el dueño diga “trabaja el pendiente 3”, prepara lo que ese paso necesita (un borrador, la cuenta de lo que se debe tal como viene en los correos, las preguntas que faltan) y déjalo en el hilo. Lo manda o lo decide él.
 9. En la corrida del cierre: juntas que se agendaron hoy, pagos y cargos que llegaron hoy (tal como dice el correo), borradores listos para mandar, decisiones que salieron por correo y los pendientes que vencen mañana.
-10. Entrega el resumen: arriba la lista de pendientes ordenada por fecha (lo que vence primero, arriba; lo «sin fecha», al final), y abajo una línea por cosa, con liga al hilo. Las secciones vacías no salen.
+10. Entrega el resumen: arriba la lista de pendientes ordenada por fecha (lo que vence primero, arriba; lo “sin fecha”, al final), y abajo una línea por cosa, con liga al hilo. Las secciones vacías no salen.
 
 ## Se ve bien cuando
 - El inbox queda solo con Para ti, Revisar, Responder y Borrador listo.
@@ -47,7 +47,7 @@ Puedes usar:
 - Leer, etiquetar y archivar correos de Gmail.
 - Crear borradores.
 - Leer el calendario.
-- Escribir en la lista «Pendientes del correo» (un documento o una lista de tareas del dueño).
+- Escribir en la lista “Pendientes del correo” (un documento o una lista de tareas del dueño).
 
 No tienes permiso para:
 - Enviar, borrar ni marcar como spam.
