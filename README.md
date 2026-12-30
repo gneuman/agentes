@@ -1,6 +1,6 @@
 # Agentes para dueños de PyME
 
-**89 agentes** en español, como skills, para lo que se repite cada semana en una empresa y hoy depende de que alguien se acuerde: prospectos, cotizaciones, cobranza, gastos, citas y el reporte del dueño.
+**90 agentes** en español, como skills, para lo que se repite cada semana en una empresa y hoy depende de que alguien se acuerde: prospectos, cotizaciones, cobranza, gastos, citas y el reporte del dueño.
 
 Cada carpeta trae su `SKILL.md` (lo que hace el agente, paso a paso) y su `pruebas.md` (cómo saber que lo hizo bien). Funcionan en Claude, Claude Code, Cursor y cualquier agente que lea skills.
 
@@ -107,6 +107,7 @@ O descarga un `SKILL.md` y súbelo a Claude (Ajustes → Capacidades → Skills)
 | [Repite solo lo que sí te funcionó](skills/repite-solo-lo-que-si-te-funciono/SKILL.md) | Que sepas si una promoción, un anuncio, un correo o un cambio en tu negocio dio más de lo que vendes en un periodo normal, y que quede escrito para no volver a discutirlo. Compara cada prueba con tus seis periodos anteriores y solo la vuelve regla cuando funciona dos veces. | [Página](https://www.gabrielneuman.com/agentes/repite-solo-lo-que-si-te-funciono/?utm_source=github&utm_medium=skills&utm_campaign=agentes) |
 | [Tu libro con lo que ya sabes](skills/tu-libro-con-lo-que-ya-sabes/SKILL.md) | Que lo que ya explicaste en llamadas, posts, presentaciones y clases se vuelva un manual o un libro con tu voz, capítulo por capítulo, listo para que lo revises y lo publiques tú. | [Página](https://www.gabrielneuman.com/agentes/tu-libro-con-lo-que-ya-sabes/?utm_source=github&utm_medium=skills&utm_campaign=agentes) |
 | [Un evento con la sala llena](skills/un-evento-con-la-sala-llena/SKILL.md) | Que tu charla, taller o webinar llegue con la gente registrada, que los registrados sí lleguen y que en las 48 horas siguientes cada asistente reciba el seguimiento que le toca, todo en borrador para tu sí. | [Página](https://www.gabrielneuman.com/agentes/un-evento-con-la-sala-llena/?utm_source=github&utm_medium=skills&utm_campaign=agentes) |
+| [Ve cómo te fue de verdad](skills/ve-como-te-fue-de-verdad/SKILL.md) | Que planees el año que entra con lo que sí pasó en este y no con lo que recuerdas. Cuenta tu año mes por mes con tus facturas, tu agenda o tu lista de ventas, lo compara con lo que tú creías y te deja las diferencias para que escribas una sola decisión. | [Página](https://www.gabrielneuman.com/agentes/ve-como-te-fue-de-verdad/?utm_source=github&utm_medium=skills&utm_campaign=agentes) |
 
 <!-- agentes:fin -->
 
